@@ -1,0 +1,14 @@
+node_modules/
+**/node_modules/
+dist/
+build/
+.cache/
+.tmp/
+**/.vite/
+coverage/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+backend/prisma/dev.db
+backend/prisma/*.db-journal
